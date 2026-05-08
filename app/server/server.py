@@ -72,7 +72,7 @@ async def main():
         sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         sock.setsockopt(socket.IPPROTO_IPV6, socket.IPV6_V6ONLY, 0)
         sock.bind((args.host, args.port))
-        log.info("Usando IPv6 (también acepta IPv4)")
+        log.info("Usando IPv6")
     except OSError:
         log.warning("IPv6 no disponible, usando IPv4")
         sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
